@@ -1,4 +1,4 @@
-# CityFix NB — AI City Problem Detector ([Link]([url](https://cityfix-nb.vercel.app/)))
+# CityFix NB — AI City Problem Detector ([Link](https://cityfix-nb.vercel.app/))
 
 A functional React/Vite + FastAPI MVP for community-maintenance reports in New Brunswick and Rutgers. Independent project; not an official municipal or university service.
 
